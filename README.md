@@ -6,6 +6,8 @@ So everything you see here, I built with AI, mostly Claude Code, just by telling
 
 ## Stuff I've built
 
+**[2026 Year in Review](https://github.com/thataiputzinggirl/ai-year-in-review)** turns what ChatGPT or Claude remembers about your year into a story you tap through. You get your top uses, the projects you never finished, a snarky verdict on how you use AI and a card to share. Copy one prompt, paste the answer back, and that's it. It all runs in your browser, so nothing you paste gets sent to me. [Make yours free](https://thataiputzinggirl.github.io/ai-year-in-review/).
+
 **[Side Hustle City](https://github.com/thataiputzinggirl/side-hustle-city)** is a GTA-style city game where you win by working side hustles instead of stealing cars. You deliver pizzas, drive taxis and run packages to buy faster cars and unlock the city. Claude Code built it from one prompt in about 23 minutes. [Play it free in your browser](https://thataiputzinggirl.github.io/side-hustle-city/), or paste one line into Claude Code and build your own.
 
 ## Come hang out with me
